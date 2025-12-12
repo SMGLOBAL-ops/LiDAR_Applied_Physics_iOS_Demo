@@ -3,7 +3,24 @@ LiDAR Applied Physics – iOS Toy Model
 A minimal iOS demonstration of Apple LiDAR–based scene understanding using ARKit + RealityKit, framed from first-principles physics through to practical spatial computation.
 The project reconstructs real-world geometry and derives floor area / spatial metrics from AR mesh data as a proof-of-concept.
 
-⸻
+<!-- Screenshots -->
+<div align="center">
+  <img
+    src="https://github.com/user-attachments/assets/0e2ac751-aa53-4c28-a727-feed409cecb1"
+    alt="Screenshot 2025-12-12 at 20:38:25"
+    width="395"
+    height="855"
+  />
+
+  <img
+    src="https://github.com/user-attachments/assets/311f0d63-3779-4e27-a8ab-d11538d669f7"
+    alt="Screenshot 2025-12-12 at 20:38:36"
+    width="395"
+    height="852"
+  />
+</div>
+
+<br />
 
 Overview
 
